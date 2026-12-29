@@ -423,6 +423,9 @@ body.light-mode .btn-primary { color: #ffffff; }
     font-family: 'IBM Plex Mono', monospace;
 }
 
+.project-card + .project-card { margin-top: 32px; }
+.project-image.cover-fit { aspect-ratio: 63 / 50; }
+
 /* Contact */
 .contact { max-width: 1200px; margin: 110px auto; padding: 0 20px; }
 
@@ -546,6 +549,7 @@ footer .signature:hover { color: var(--accent); opacity: 1; }
 
     .project-card { grid-template-columns: 1fr; gap: 24px; padding: 26px; }
     .project-image { height: 220px; }
+    .project-image.cover-fit { height: auto; }
 
     .contact-container { padding: 32px 22px; }
     .contact-content { grid-template-columns: 1fr; }
@@ -714,6 +718,31 @@ footer .signature:hover { color: var(--accent); opacity: 1; }
     <div class="section-header">
         <div class="eyebrow"><span class="dot"></span>~/projects</div>
         <h2>المشاريع والأعمال</h2>
+    </div>
+
+    <div class="project-card reveal">
+        <div class="project-image cover-fit">
+            <img src="bunn-runner-cover.jpg" alt="سباق البن">
+        </div>
+        <div class="project-content">
+            <div class="project-header">
+                <h3>سباق البن</h3>
+                <span class="status-badge">متاحة الآن</span>
+            </div>
+            <p>
+                لعبة جري لا تنتهي بطابع سوداني: اختر الزول أو الكنداكة، اقفز وانزلق لتفادي العقبات في السوق، واجمع أكبر قدر من البن.
+            </p>
+            <div class="project-tags">
+                <span class="tag">تطوير ألعاب</span>
+                <span class="tag">HTML5</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">هوية سودانية</span>
+            </div>
+            <a href="https://m7oba.itch.io/bunn-runner" target="_blank" rel="noopener noreferrer" class="btn btn-warm">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                العب الآن
+            </a>
+        </div>
     </div>
 
     <div class="project-card reveal">
